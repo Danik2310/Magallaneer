@@ -4,7 +4,7 @@
 
 ** Private codebase — developed under client confidentiality agreement.**
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-magallaneer.io-f59e0b?style=for-the-badge)](https://magallaneer-live.vercel.app)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-magallaneer--live.vercel.app-f59e0b?style=for-the-badge)](https://magallaneer-live.vercel.app)
 
 ---
 
